@@ -532,10 +532,8 @@ PRODUCT_PACKAGES += \
     adpl \
     adsprpcd \
     capsense_reset \
-    charge_only_mode \
     cnd \
     cnss-daemon \
-    hvdcp_opti \
     android.hardware.biometrics.fingerprint@2.1-fpcservice \
     android.hardware.bluetooth@1.0-service-qti \
     android.hardware.drm@1.4-service.widevine \
