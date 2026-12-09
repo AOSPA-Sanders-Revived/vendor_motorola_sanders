@@ -89,7 +89,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sanders/proprietary/vendor/etc/wifi/WCNSS_qcom_wlan_nv_India.bin:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/WCNSS_qcom_wlan_nv_India.bin \
     vendor/motorola/sanders/proprietary/vendor/etc/wifi/WCNSS_qcom_wlan_nv_epa.bin:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/WCNSS_qcom_wlan_nv_epa.bin \
     vendor/motorola/sanders/proprietary/vendor/etc/wifi/WCNSS_wlan_dictionary.dat:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/WCNSS_wlan_dictionary.dat \
-    vendor/motorola/sanders/proprietary/vendor/etc/xtwifi.conf:$(TARGET_COPY_OUT_VENDOR)/etc/xtwifi.conf \
     vendor/motorola/sanders/proprietary/vendor/firmware/a530_gpmu.fw2:$(TARGET_COPY_OUT_VENDOR)/firmware/a530_gpmu.fw2 \
     vendor/motorola/sanders/proprietary/vendor/firmware/a530_pfp.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/a530_pfp.fw \
     vendor/motorola/sanders/proprietary/vendor/firmware/a530_pm4.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/a530_pm4.fw \
@@ -329,7 +328,6 @@ PRODUCT_PACKAGES += \
     com.dsi.ant@1.0-impl \
     gatekeeper.msm8953 \
     keystore.msm8953 \
-    vendor.qti.gnss@4.0-impl \
     vendor.qti.hardware.bluetooth_sar@1.1-impl \
     vendor.qti.hardware.btconfigstore@1.0-impl \
     vendor.qti.hardware.btconfigstore@2.0-impl \
@@ -354,36 +352,22 @@ PRODUCT_PACKAGES += \
     libbt-hidlclient \
     libbtnv \
     libcacertclient \
-    libcdfw \
-    libcdfw_remote_api \
     libcne \
     libcneapiclient \
     libcneoplookup \
     libcneqmiutils \
     libconfigdb \
     libcpion \
-    libdataitems \
     libdisp-aba \
     libdrmfs \
     libdrmtime \
     libdsi_netctrl \
     libdsutils \
     libfastcvadsp_stub \
-    libgdtap \
-    libgnsspps \
     libgpudataproducer \
     libhdcpsrm \
     libhdr_tm \
     libidl \
-    libizat_client_api \
-    libizat_core \
-    liblbs_core \
-    libloc_api_v02 \
-    libloc_socket \
-    liblocationservice \
-    liblocationservice_glue \
-    liblowi_client \
-    liblowi_wifihal \
     liblqe \
     libmdmdetect \
     libmm-hdcpmgr \
@@ -398,7 +382,6 @@ PRODUCT_PACKAGES += \
     libperfgluelayer \
     libperfioctl \
     libperipheral_client \
-    libqcc_file_agent \
     libqcci_legacy \
     libqcmaputils \
     libqcrilFramework \
@@ -450,7 +433,6 @@ PRODUCT_PACKAGES += \
     libwqe \
     libwvhidl \
     libxml \
-    libxtadapter \
     qcrild_librilutils \
     qtibus \
     qtimutex \
@@ -465,14 +447,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.data.factory@2.3 \
     vendor.qti.data.mwqem@1.0 \
     vendor.qti.data.slm@1.0 \
-    vendor.qti.gnss@1.0 \
-    vendor.qti.gnss@1.1 \
-    vendor.qti.gnss@1.2 \
-    vendor.qti.gnss@2.0 \
-    vendor.qti.gnss@2.1 \
-    vendor.qti.gnss@3.0 \
-    vendor.qti.gnss@4.0-service \
-    vendor.qti.gnss@4.0 \
     vendor.qti.hardware.bluetooth_sar@1.0 \
     vendor.qti.hardware.bluetooth_sar@1.1 \
     vendor.qti.hardware.cacert@1.0 \
@@ -488,7 +462,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.data.qmi@1.0 \
     vendor.qti.hardware.fm@1.0 \
     vendor.qti.hardware.mwqemadapter@1.0 \
-    vendor.qti.hardware.qccsyshal@1.0 \
     vendor.qti.hardware.radio.am@1.0 \
     vendor.qti.hardware.radio.ims@1.0 \
     vendor.qti.hardware.radio.ims@1.1 \
@@ -556,7 +529,6 @@ PRODUCT_PACKAGES += \
     qcrilmsgtunnel \
     qcrilhook \
     manifest_android.hardware.drm@1.4-service.widevine.xml \
-    vendor.qti.gnss@4.0-service.xml \
     adpl \
     adsprpcd \
     capsense_reset \
@@ -575,8 +547,6 @@ PRODUCT_PACKAGES += \
     imsqmidaemon \
     imsrcsd \
     irsc_util \
-    loc_launcher \
-    lowi-server \
     mm-pp-dpps \
     mm-qcamera-daemon \
     netmgrd \
@@ -592,8 +562,7 @@ PRODUCT_PACKAGES += \
     sensors.qti \
     tftp_server \
     thermal-engine \
-    time_daemon \
-    xtra-daemon
+    time_daemon
 
 PRODUCT_PACKAGES += \
     system_ext_priv-app_ims_lib_arm64_libimscamera_jni_so \
