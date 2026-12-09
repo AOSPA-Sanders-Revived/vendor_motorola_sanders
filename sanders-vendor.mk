@@ -121,27 +121,16 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sanders/proprietary/vendor/radio/qcril_database/upgrade/9_version_update_ecc_table.sql:$(TARGET_COPY_OUT_VENDOR)/radio/qcril_database/upgrade/9_version_update_ecc_table.sql
 
 PRODUCT_PACKAGES += \
-    eglSubDriverAndroid \
-    libEGL_adreno \
-    libGLESv1_CM_adreno \
-    libGLESv2_adreno \
-    libC2D2 \
-    libCB \
-    libOpenCL \
     libQSEEComAPI \
     libacdb-fts \
     libacdbloader \
     libacdbrtac \
     libadiertac \
-    libadreno_utils \
     libaudcal \
     libaudioalsa \
     libaudioparsers \
-    libc2d30_bltlib \
     libdiag \
     libfastcvopt \
-    libgsl \
-    libllvm-glnext \
     libqtigef \
     com.fingerprints.extension@1.0_vendor \
     lib_mot_app6_metadata \
@@ -325,7 +314,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.bluetooth_sar@1.1-impl \
     vendor.qti.hardware.btconfigstore@1.0-impl \
     vendor.qti.hardware.btconfigstore@2.0-impl \
-    vulkan.adreno \
     lib-imsSDP \
     lib-imscmservice \
     lib-imsdpl \
@@ -358,7 +346,6 @@ PRODUCT_PACKAGES += \
     libdsi_netctrl \
     libdsutils \
     libfastcvadsp_stub \
-    libgpudataproducer \
     libhdcpsrm \
     libhdr_tm \
     libidl \
@@ -553,8 +540,4 @@ PRODUCT_PACKAGES += \
     vendor_firmware_wlan_prima_WCNSS_qcom_wlan_nv_Brazil_bin \
     vendor_firmware_wlan_prima_WCNSS_qcom_wlan_nv_India_bin \
     vendor_firmware_wlan_prima_WCNSS_qcom_wlan_nv_epa_bin \
-    vendor_firmware_wlan_prima_WCNSS_wlan_dictionary_dat \
-    vendor_lib_libEGL_adreno_so \
-    vendor_lib_libGLESv2_adreno_so \
-    vendor_lib64_libEGL_adreno_so \
-    vendor_lib64_libGLESv2_adreno_so
+    vendor_firmware_wlan_prima_WCNSS_wlan_dictionary_dat
