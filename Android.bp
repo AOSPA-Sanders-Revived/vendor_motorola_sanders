@@ -7,7 +7,6 @@ soong_namespace {
         "device/motorola/sanders",
         "hardware/motorola",
         "vendor/qcom/common/vendor/adreno-5xx",
-        "vendor/qcom/common/system/bt",
     ],
 }
 
@@ -10370,6 +10369,34 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "com.qualcomm.qti.ant@1.0",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/com.qualcomm.qti.ant@1.0.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
 }
 
 cc_prebuilt_library_shared {

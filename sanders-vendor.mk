@@ -475,6 +475,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.latency@2.1 \
     libdtvhal \
     libdtvtuner \
+    com.qualcomm.qti.ant@1.0 \
     com.qualcomm.qti.dpm.api@1.0 \
     com.quicinc.cne.api@1.0 \
     com.quicinc.cne.api@1.1 \
